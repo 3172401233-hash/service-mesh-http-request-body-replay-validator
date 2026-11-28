@@ -1,0 +1,13 @@
+{
+  "name": "service-mesh-http-request-body-replay-validator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Body state machine and replayer for proxied HTTP retries (pure computation, no real connections)",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
